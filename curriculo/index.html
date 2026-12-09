@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Currículo | Fábio André Campos da Cruz</title>
+<meta name="description" content="Currículo de Fábio André Campos da Cruz, desenvolvedor backend sênior em C# e .NET, de Votorantim, SP.">
+<link rel="icon" href="../assets/fabiocruz-mark.png" type="image/png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#123C63;--blue:#3A83B7;--coral:#FF5A5F;--ink:#0E2238;--ice:#EEF5FA;--muted:#4F6579;--line:#D5E2EC;--slant:-12deg;color-scheme:light}
+*{box-sizing:border-box;margin:0}
+body{font-family:Figtree,system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.6;font-size:17px}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.1;letter-spacing:-.02em}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+
+.top{border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+.top a.back{font-size:.95rem;color:var(--muted);text-decoration:none}
+.top a.back:hover{color:var(--coral)}
+.top img{height:34px;width:auto}
+
+.btn{display:inline-block;padding:13px 26px;border-radius:10px;font:600 1rem Outfit,sans-serif;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.primary{background:var(--coral);color:#fff}
+.btn.primary:hover{background:#e84a50}
+.btn.ghost{border-color:var(--blue);color:var(--blue);background:transparent}
+.btn.ghost:hover{background:var(--blue);color:#fff}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+
+/* cabeçalho */
+.head{position:relative;overflow:hidden;padding:56px 0 72px}
+.head::before{content:"";position:absolute;right:-10%;top:0;bottom:0;width:40%;background:var(--navy);transform:skewX(var(--slant))}
+.head .wrap{position:relative}
+.head h1{font-size:clamp(2.2rem,4.8vw,3.4rem);font-weight:800;max-width:16ch}
+.head .role{margin:14px 0 22px;color:var(--muted);font-size:1.15rem}
+.contacts{list-style:none;padding:0;display:flex;gap:8px 22px;flex-wrap:wrap;margin-bottom:26px;font-weight:500}
+.contacts a{text-decoration:none;border-bottom:2px solid var(--coral)}
+.contacts a:hover{color:var(--coral)}
+
+section{padding:64px 0}
+section.alt{background:var(--ice)}
+h2{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;margin-bottom:26px}
+h3{font-size:1.2rem;margin-bottom:14px;color:var(--navy)}
+.cv{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px}
+.blk{margin-bottom:34px}
+.facts{list-style:none;padding:0;color:var(--muted)}
+.facts li{padding:10px 0;border-bottom:1px solid var(--line)}
+.facts strong{color:var(--ink);display:block;font-weight:600}
+.skills{display:flex;flex-wrap:wrap;gap:8px}
+.skills span{padding:6px 14px;border-radius:8px;background:#fff;border:1px solid var(--line);font-weight:500;font-size:.92rem}
+.area{border-left:4px solid var(--coral);padding:2px 0 2px 18px;margin-bottom:22px}
+.area b{font-family:Outfit,sans-serif;font-size:1.05rem}
+.area p{color:var(--muted);font-size:.97rem}
+
+footer{padding:26px 0;background:var(--ink);color:#9DB3C6;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+footer a{color:#fff}
+
+@media (max-width:860px){
+  .cv{grid-template-columns:1fr;gap:8px}
+  .head::before{width:80%;right:-40%;opacity:.12}
+}
+
+/* impressão: vira um currículo limpo de uma a duas páginas */
+@page{margin:16mm}
+@media print{
+  .top,.noprint,footer,.head::before{display:none!important}
+  body{font-size:11pt;color:#000;background:#fff}
+  .head{padding:0 0 12px}
+  section,section.alt{background:none;padding:12px 0}
+  .cv{grid-template-columns:.8fr 1.2fr;gap:28px}
+  .contacts a{border-bottom:0}
+  .area,.blk{break-inside:avoid}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="wrap">
+  <a class="back" href="../">Voltar ao site</a>
+  <img src="../assets/fabiocruz-mark.png" alt="Fábio Cruz Sistemas">
+</div></div>
+
+<header class="head"><div class="wrap">
+  <h1>Fábio André Campos da Cruz</h1>
+  <p class="role">Desenvolvedor Backend Sênior · Votorantim, SP</p>
+  <ul class="contacts">
+    <li><a href="mailto:faccruz@gmail.com">faccruz@gmail.com</a></li>
+    <li><a href="https://www.linkedin.com/in/fabiocamposcruz/" rel="noopener">LinkedIn</a></li>
+    <li><a href="https://github.com/faccruz" rel="noopener">GitHub</a></li>
+  </ul>
+  <div class="btns noprint">
+    <button class="btn primary" onclick="window.print()">Salvar currículo em PDF</button>
+    <a class="btn ghost" href="../#solucoes">Ver soluções da empresa</a>
+  </div>
+</div></header>
+
+<section class="alt">
+<div class="wrap cv">
+  <div>
+    <div class="blk">
+      <h3>Formação</h3>
+      <ul class="facts">
+        <li><strong>Análise de Sistemas</strong>Graduação</li>
+        <li><strong>Gestão de TI</strong>Pós-graduação</li>
+        <li><strong>Gestão de Projetos</strong>Pós-graduação</li>
+      </ul>
+    </div>
+    <div class="blk">
+      <h3>Tecnologias</h3>
+      <div class="skills">
+        <span>C#</span><span>.NET Core</span><span>VB.NET</span><span>Delphi</span>
+        <span>Entity Framework Core</span><span>SQL Server</span><span>PostgreSQL</span><span>SQLite</span>
+        <span>SAP Business One Service Layer</span><span>HanaSQL</span><span>Docker</span><span>n8n</span>
+      </div>
+    </div>
+  </div>
+
+  <div>
+    <h3>Atuação</h3>
+    <div class="area"><b>Backend e arquitetura</b><p>APIs e sistemas em C# e .NET Core com Clean Architecture e design modular, do legado em VB.NET e Delphi aos projetos novos.</p></div>
+    <div class="area"><b>Integração com ERP</b><p>Integrações com SAP Business One via Service Layer e consultas em HanaSQL.</p></div>
+    <div class="area"><b>Dados</b><p>Modelagem e consultas em SQL Server, PostgreSQL e SQLite, com acesso via Entity Framework Core.</p></div>
+    <div class="area"><b>Infraestrutura e automação</b><p>Conteinerização com Docker e automações em n8n. Home server próprio em Debian com CasaOS, Tailscale, Nextcloud, Nginx Proxy Manager e Uptime Kuma.</p></div>
+    <div class="area"><b>Gestão</b><p>Visão de gestão de TI e de projetos, aplicada no planejamento e na entrega dos meus produtos.</p></div>
+    <div class="area"><b>Produtos próprios</b><p>FabFit (academias), FabAuto (oficinas mecânicas) e FabDesk (helpdesk), publicados pela Fábio Cruz Sistemas.</p></div>
+  </div>
+</div>
+</section>
+
+<footer><div class="wrap">
+  <span>© <span id="ano"></span> Fábio Cruz Sistemas</span>
+  <a href="../">Voltar ao site</a>
+</div></footer>
+<script>document.getElementById('ano').textContent=new Date().getFullYear()</script>
+</body>
+</html>
